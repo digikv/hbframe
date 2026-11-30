@@ -1,0 +1,7 @@
+description=hbframe: tables in memory (like pandas DataFrame)
+
+libpaths=lib/${hb_plat}/${hb_comp}
+libs=hbframe
+
+# hbframe sorts with hbnumpy: clone https://github.com/digikv/hbnumpy next to hbframe
+hbcs=../hbnumpy/hbnumpy.hbc

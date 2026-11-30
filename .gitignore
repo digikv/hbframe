@@ -1,0 +1,10 @@
+lib/
+obj/
+*.exe
+*.o
+*.obj
+*.blog
+*.dbf
+tests/*.png
+tests/test
+tests/demo

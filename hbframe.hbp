@@ -1,0 +1,11 @@
+# hbframe: tables in memory for Harbour (like pandas DataFrame)
+#   hbmk2 hbframe.hbp            -> lib/<platform>/<compiler>/
+# then programs:  hbmk2 myprog.prg <path>/hbframe.hbc
+-hblib
+-inc
+-olib/${hb_plat}/${hb_comp}/${hb_name}
+-workdir=obj/${hb_plat}/${hb_comp}
+
+-w3 -es2
+
+hbframe.prg
