@@ -128,3 +128,9 @@ hbmk2 demo.prg ../../hbplot/hbplot.hbc && demo         with hbplot next to hbfra
 
 The same license as Harbour: GPL 2 or later, with the Harbour exception, which allows linking
 into programs under any license (see `LICENSE.txt`).
+
+## Support
+
+This library is developed in my spare time. If it helps you in your work, a voluntary donation to support further development is warmly appreciated:
+
+- **PayPal:** `digikv@yahoo.com` ([donate](https://www.paypal.com/donate/?business=digikv%40yahoo.com&currency_code=EUR))
